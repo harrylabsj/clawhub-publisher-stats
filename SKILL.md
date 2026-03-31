@@ -1,11 +1,21 @@
 ---
 name: clawhub-publisher-stats
-description: Fetch live ClawHub publisher metrics for a specific user, including published skills, author rank, total downloads, stars, current installs, all-time installs, comments, and top-skill breakdowns. Use when users ask for a ClawHub/OpenClaw author's published skill data, marketplace performance, install counts, download counts, star counts, or a per-skill metrics report.
+description: Fetch live ClawHub publisher metrics for a specific user, including published skills, author rank, total downloads, stars, current installs, all-time installs, comments, and top-skill breakdowns. Use when users ask to 查某个 ClawHub/OpenClaw 用户发布了哪些 skill、查作者数据、查发布者表现、查技能市场数据、看安装量/下载量/星标/评论、统计某个作者的 skills、分析某个发布者的 marketplace performance, publisher stats, author stats, creator analytics, install counts, download counts, star counts, comment counts, top skills, or a per-skill metrics report.
 ---
 
 # ClawHub Publisher Stats
 
 Use this skill when the user wants marketplace data for a ClawHub publisher.
+
+Common trigger phrases:
+- 查某个用户发布了哪些 skill
+- 查作者数据 / 查发布者数据
+- 看某个 ClawHub 用户的安装量、下载量、星标
+- 统计这个作者的 skills 表现
+- 分析这个发布者的 marketplace performance
+- fetch ClawHub publisher stats
+- show this creator's skills and metrics
+- get install/download/star counts for an author's skills
 
 ## Workflow
 
